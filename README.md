@@ -148,7 +148,7 @@ The same SQL injection payloads and enumeration tests were run against `/staff/l
 ```
 .
 ├── README.md                              ← this file
-├── Mediroza_Pentest_Report.pdf            ← full professional report (24 pages)
+├── Mediroza_Pentest_Report.pdf            ← full professional report
 ├── screenshots/                            ← all evidence referenced above
 ```
 
@@ -189,8 +189,8 @@ Full details for each item are in the final report.
 
 **Muhammad Talha** <br>
 
-🔗 LinkedIn: [linkedin.com/in/talha2715](https://www.linkedin.com/in/talha2715/) <br>
+🔗 LinkedIn: [https://www.linkedin.com/in/muhammad-talha-98b39b279/) <br>
 
-**Date:** October 02,2026
+**Date:** Nov 26 2026
 
 **Classification:** Confidential — prepared for Networkwalks internship review only
