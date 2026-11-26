@@ -73,9 +73,9 @@ All three retrieved PDFs were encrypted (RC4, 128-bit, Revision 3). Hashes were 
 | `patient_report_2.pdf` | P. Reddy | `password` |
 | `patient_report_3.pdf` | E. Thompson | `!@#$%^&` |
 
-![Password cracked - report 1](Password '123456' recovered for patient_report_1.png)
-![Password cracked - report 2](Password 'password' recovered for patient_report_2.png)
-![Password cracked - report 3](Password !@#$%^& recovered for patient_report_3.png)
+![Password cracked - report 1](Password__123456__recovered_for_patient_report_1_.png)
+![Password cracked - report 2](Password__password__recovered_for_patient_report_2.png)
+![Password cracked - report 3](Password_________recovered_for_patient_report_3.png)
 
 ---
 
